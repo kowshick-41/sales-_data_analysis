@@ -1,0 +1,16 @@
+Date,Product,City,Quantity,Price,Sales,Month
+2026-01-05,Laptop,Chennai,2,50000,100000,January
+2026-01-10,Mobile,Madurai,5,15000,75000,January
+2026-01-15,Headphones,Karur,10,1000,10000,January
+2026-02-02,Laptop,Chennai,3,50000,150000,February
+2026-02-08,Mobile,Trichy,4,15000,60000,February
+2026-02-15,Keyboard,Madurai,8,800,6400,February
+2026-03-03,Mouse,Karur,12,500,6000,March
+2026-03-12,Laptop,Chennai,2,50000,100000,March
+2026-03-20,Mobile,Trichy,6,15000,90000,March
+2026-04-05,Headphones,Madurai,7,1000,7000,April
+2026-04-10,Keyboard,Karur,9,800,7200,April
+2026-04-18,Laptop,Chennai,4,50000,200000,April
+2026-05-02,Mobile,Trichy,5,15000,75000,May
+2026-05-12,Mouse,Madurai,10,500,5000,May
+2026-05-20,Headphones,Karur,8,1000,8000,May
